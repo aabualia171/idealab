@@ -1,0 +1,296 @@
+body{
+    background-color:#EED6D3;
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Navbar Flexbox Alignment */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    position: relative;
+    z-index: 10;
+    margin-top: -60px;
+}
+
+.logo{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(141, 92, 88, 0.15);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    margin-top: 30px;
+   
+}
+
+.logo:hover {
+    transform: scale(1.08) rotate(3deg);
+}
+
+.nav-buttons{
+    display: flex;
+    align-items:left;
+    gap: 32px;
+    font-size: 24px;
+    margin: 0 auto;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    color: #4A3E3D;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 2px;
+    transition: color 0.3s ease;
+}
+
+.nav-buttons a:hover {
+    color: #8D5C58;
+}
+
+.nav-buttons a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #8D5C58;
+    transition: width 0.3s ease;
+}
+
+.nav-buttons a:hover::after,
+.nav-buttons a.active::after {
+    width: 100%;
+}
+
+.bag-icon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #8D5C58;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+.bag-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: #8D5C58;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Decorative Background Blobs - Soft Pink & Pastel Glow */
+.TITLE{
+    margin-top: -3px;
+    text-align: center;
+    border: solid pink 1px;
+    height:40px;
+    background-color: rgb(255, 146, 231);
+
+}
+
+.photo-slider {
+    width: 1000px;
+    max-width: 100%;
+    height: 400px;
+    margin: 40px auto;
+    overflow: hidden;
+    padding: 20px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.slider-track {
+    display: flex;
+    width: 200%;
+    align-items: center;
+    transition: transform 0.6s ease;
+}
+
+.slide-image {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+    border-radius: 20px;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.85);
+    color: #4A3E3D;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+    border-radius: 20px  ;
+}
+
+.slider-btn:hover {
+    background: rgba(255, 255, 255, 1);
+}
+
+.slider-btn.prev {
+    left: 16px;
+}
+
+.slider-btn.next {
+    right: 16px;
+}
+
+/* Sub-sliders under main slider */
+.sub-sliders-container {
+    width: 1000px;
+    max-width: 100%;
+    margin: 12px auto 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* space between each sub-slider */
+}
+
+.sub-slider {
+    overflow: hidden;
+    width: 100%;
+    display: none;
+    position: relative; /* allow absolute-positioned buttons */
+    padding: 8px 48px; /* room for nav buttons */
+}
+
+.sub-track {
+    display: flex;
+    align-items: center;
+    will-change: transform;
+}
+
+.sub-slide {
+    flex: 0 0 200px;
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-right: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.sub-slider.show {
+    display: block;
+}
+
+.nav-buttons a.active {
+    color: #8D5C58;
+}
+
+/* Buttons for sub-slider (smaller) */
+.sub-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.55);
+    color: #ffffff;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.22);
+    cursor: pointer;
+    z-index: 12;
+    transition: transform 0.12s ease, background 0.12s ease;
+
+}
+
+.sub-nav-btn:hover { transform: translateY(-50%) scale(1.06); background: rgba(0,0,0,0.65); }
+
+.sub-nav-btn.prev { left: 12px; }
+.sub-nav-btn.next { right: 12px; }
+
+/* Slightly more padding for centered slider to make room for arrows */
+.sub-slider.centered { padding-left: 72px; padding-right: 72px; }
+
+/* Center styling for the focused (second) sub-slider */
+.sub-slider.centered {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+/* Centered button for the focused sub-slider (e.g., second one) */
+.sub-center-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #8D5C58;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    z-index: 8;
+    box-shadow: 0 6px 18px rgba(141,92,88,0.18);
+    font-weight: 600;
+}
+
+.sub-center-btn:hover { opacity: 0.95; }
+
+/* make slides look clickable in centered sub-slider */
+.sub-slider.centered .sub-slide { cursor: pointer; }
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .nav-buttons {
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 18px;
+    }
+}

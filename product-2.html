@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product 2 - Order</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <a href="home.HTML" class="back-link">&larr; Back to Home</a>
+            <a href="shop.html" class="bag-icon" aria-label="Shopping bag">&#128717;<span class="bag-count">0</span></a>
+        </div>
+        <div class="product-page">
+            <div class="product-image">
+                <img src="https://cdn.photoroom.com/v2/image-cache?path=gs%3A%2F%2Fbackground-7j6xz%2Fusers%2Ftemplates%2FDcxZpmZKtLUy0c7lh4XGjbUlfHD3%2F90d3c2d8-2653-4dfd-8f55-e0375583a6fd%2Fbb35862d-52b8-4055-9374-2b1847c188f4_template.jpg&cacheBustingKey=1778970424" alt="Product 2">
+            </div>
+            <div class="product-info" data-product-name="Hair Accessory - Product 2">
+                <h1>Hair Accessory - Product 2</h1>
+                <p class="price">$19.99</p>
+                <p class="description">Beautiful and elegant hair accessory perfect for any occasion.</p>
+
+                <form class="order-form">
+                    <div class="form-group">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" min="1" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address:</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="order-btn">Add to Bag</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="product.js"></script>
+</body>
+</html>

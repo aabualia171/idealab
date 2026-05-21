@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Bag - Idea Lab</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <main class="shop-container">
+        <div class="top-bar">
+            <a href="home.HTML" class="back-link">&larr; Back to Home</a>
+            <div class="bag-icon" aria-label="Shopping bag">&#128717;<span class="bag-count">0</span></div>
+        </div>
+
+        <section class="shop-page">
+            <div class="shop-header">
+                <h1>Your Bag</h1>
+                <button type="button" class="clear-btn">Clear Bag</button>
+            </div>
+
+            <div id="cartItems" class="cart-items"></div>
+            <p id="emptyBag" class="empty-bag">Your bag is empty.</p>
+
+            <div class="cart-summary">
+                <span>Total items</span>
+                <strong id="totalItems">0</strong>
+            </div>
+
+            <div class="cart-summary total-price-row">
+                <span>Total price</span>
+                <strong id="totalPrice">$0.00</strong>
+            </div>
+
+            <button type="button" class="buy-btn">Buy</button>
+        </section>
+    </main>
+
+    <script src="shop.js"></script>
+</body>
+</html>
